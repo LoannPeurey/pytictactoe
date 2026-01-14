@@ -1,0 +1,1 @@
+from .cli import play_game as cli
